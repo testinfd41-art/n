@@ -147,7 +147,6 @@
     librewolf
     brave-origin
     kitty
-    obsidian
     emacs-all-the-icons-fonts
     xdg-utils
     kdlfmt
