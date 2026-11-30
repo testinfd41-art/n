@@ -1,9 +1,8 @@
-{
-  config,
-  lib,
-  pkgs,
-  inputs,
-  ...
+{ config
+, lib
+, pkgs
+, inputs
+, ...
 }:
 {
   imports = [
@@ -19,7 +18,6 @@
 
   time.timeZone = "Asia/Kolkata";
 
-  services.flatpak.enable = true;
   nixpkgs.config.allowUnfree = true;
   services.displayManager.ly.enable = true;
   programs.niri.enable = true;
@@ -140,18 +138,12 @@
     imagemagick
     nvd
     unzip
-    gnome-software
     wl-clipboard
     yt-dlp
     ffmpeg
     obs-studio
-    rmpc
     pdfarranger
     zenity
-    lxmenu-data
-    shared-mime-info
-    poppler-utils
-    curl
     librewolf
     brave-origin
     kitty
@@ -163,6 +155,7 @@
     python3
     qimgv
     kdePackages.okular
+    telegram-desktop
   ];
 
   programs.localsend.enable = true;

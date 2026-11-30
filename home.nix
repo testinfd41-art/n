@@ -41,20 +41,6 @@ in
     '';
   };
 
-  programs.git = {
-    enable = true;
-
-    settings = {
-      user = {
-        name = "testinfd41-art";
-        email = "testinfd41@gmail.com";
-      };
-
-      init.defaultBranch = "main";
-      pull.rebase = true;
-    };
-  };
-
   programs.noctalia.enable = true;
 
   programs.emacs = {
@@ -65,7 +51,6 @@ in
       epkgs.nix-mode
       epkgs.nixfmt
       epkgs.corfu
-      epkgs.magit
     ];
   };
 
