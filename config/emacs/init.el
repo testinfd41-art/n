@@ -1318,34 +1318,6 @@ _q_uit          _e_qualize        _]_forward     ^
  "M-o"
  #'my/hydra-window/body)
 
-;; ---------- Magit ----------
-(use-package
- magit
- :commands (magit-status magit-dispatch magit-file-dispatch)
- :custom
- ;; show magit in the current window instead of splitting
- (magit-display-buffer-function
-  #'magit-display-buffer-same-window-except-diff-v1)
- ;; word-level highlights inside changed lines
- (magit-diff-refine-hunk t)
- ;; ask before discarding with a single keypress less
- (magit-save-repository-buffers 'dontask))
-
-(with-eval-after-load 'general
-  (my/leader
-   "g"
-   '(:ignore t :which-key "git")
-   "gg"
-   #'magit-status
-   "gd"
-   #'magit-dispatch
-   "gf"
-   #'magit-file-dispatch
-   "gl"
-   #'magit-log-buffer-file ; history of the current file
-   "gb"
-   #'magit-blame-addition))
-
 (use-package
  avy
  :ensure t
